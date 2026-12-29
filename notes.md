@@ -4,5 +4,4 @@ Mes notes
 * Premier push réussi
 * Prochaine étape : les branches
 
-## \## Semaine 1 - Version de la branche conflits
-
+## Semaine 1 - Conflit résolu
