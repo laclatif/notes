@@ -1,7 +1,8 @@
-Mes notes 
- 
-- Premier dépôt créé 
-- Premier push réussi 
-- Prochaine étape : les branches 
+Mes notes
 
-## Semaine 1 - Branche creee le 28 decembre
+* Premier dépôt créé
+* Premier push réussi
+* Prochaine étape : les branches
+
+## \## Semaine 1 - Version de la branche conflits
+
