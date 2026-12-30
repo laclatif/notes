@@ -12,4 +12,4 @@
 - Commit deja pousse : git revert HEAD --no-edit
 
 ## Branches 
-- Une branche est un pointeur vers un commit
+- Une branche est une étiquette qui avance a chaque commit
