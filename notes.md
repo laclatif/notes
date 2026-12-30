@@ -5,3 +5,4 @@ Mes notes
 * Prochaine étape : les branches
 
 ## Semaine 1 - Conflit résolu
+Ligne temporaire publiée
